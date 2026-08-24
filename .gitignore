@@ -8,3 +8,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .pytest_cache/
+
+# Guia de estudo pessoal, nao faz parte da entrega
+Guia_Caminho_C.docx
