@@ -7,7 +7,7 @@
 
 > Desafio final da disciplina. Estende o serviço da ETAPA 7 com endpoint de
 > lote, registro de predições duvidosas, observabilidade e contêiner Docker.
-> A aula original está no [README.md](README.md); as atividades, em
+> A aula original está em [AULA.md](AULA.md); as atividades, em
 > [exercicios.md](exercicios.md).
 
 ## O que foi acrescentado

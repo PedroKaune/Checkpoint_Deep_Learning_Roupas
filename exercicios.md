@@ -1,6 +1,6 @@
 # Atividades — CNN do dado ao deploy
 
-> Antes de começar, execute o roteiro completo do [README](README.md) pelo menos
+> Antes de começar, execute o roteiro completo da [aula](AULA.md) pelo menos
 > uma vez e guarde os resultados de referência (acurácia de teste, curvas e
 > matriz de confusão). Todo exercício abaixo é comparado com **essa linha de
 > base**. Um experimento sem baseline não prova nada.
