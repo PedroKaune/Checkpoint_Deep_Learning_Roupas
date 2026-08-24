@@ -1,0 +1,21 @@
+# O contexto de build é enviado inteiro para o daemon do Docker antes de
+# qualquer COPY rodar. Sem este arquivo, os ~30 MB do dataset e todos os
+# artefatos de treino viajam a cada build, sem nunca entrar na imagem.
+data/
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Do outputs/ a imagem precisa apenas do modelo exportado e das classes.
+outputs/*
+!outputs/modelo_scriptado.pt
+!outputs/classes.json
+
+src/
+*.md
+imagem.png
+requirements.txt
+
+# As figuras do relatorio moram em figuras/ e nao entram na imagem.
+figuras/
